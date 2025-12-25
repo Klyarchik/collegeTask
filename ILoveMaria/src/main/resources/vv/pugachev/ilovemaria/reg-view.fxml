@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="450.0" prefWidth="600.0" style="-fx-background-color: #2E3348;"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="vv.pugachev.ilovemaria.RegController">
+
+    <children>
+        <AnchorPane layoutY="88.0" prefHeight="362.0" prefWidth="600.0" style="-fx-background-color: #fafafa;">
+            <children>
+                <Button fx:id="regRegButton" layoutX="222.0" layoutY="290.0" mnemonicParsing="false"
+                        onAction="#handleRegister" prefHeight="40.0" prefWidth="155.0"
+                        style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold; -fx-border-radius: 5;"
+                        text="Зарегистрироваться">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Button>
+                <TextField fx:id="regLoginField" layoutX="202.0" layoutY="50.0" prefHeight="38.0" prefWidth="195.0"
+                           promptText="Логин (минимум 3 символа)">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </TextField>
+                <TextField fx:id="regSurnameField" layoutX="202.0" layoutY="109.0" prefHeight="38.0" prefWidth="195.0"
+                           promptText="Фамилия">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </TextField>
+                <TextField fx:id="regNameField" layoutX="202.0" layoutY="168.0" prefHeight="38.0" prefWidth="195.0"
+                           promptText="Имя">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </TextField>
+                <PasswordField fx:id="regPasswordField" layoutX="202.0" layoutY="227.0" prefHeight="41.0" prefWidth="195.0"
+                               promptText="Пароль (минимум 4 символа)">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </PasswordField>
+                <Label fx:id="errorLabel" layoutX="202.0" layoutY="340.0" prefHeight="50.0" prefWidth="195.0"
+                       textFill="#ff4444" visible="false" wrapText="true" />
+            </children>
+        </AnchorPane>
+        <Label layoutX="227.0" layoutY="14.0" text="Регистрация" textFill="WHITE">
+            <font>
+                <Font size="36.0" />
+            </font>
+        </Label>
+        <Button layoutX="511.0" layoutY="25.0" mnemonicParsing="false" onAction="#goToEnter"
+                prefHeight="30.0" prefWidth="59.0"
+                style="-fx-background-color: transparent; -fx-text-fill: #2196F3; -fx-font-size: 14px; -fx-padding: 0; -fx-cursor: hand;"
+                text="Вход">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Button>
+    </children>
+</AnchorPane>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="vv.pugachev.ilovemaria.MainController"
+      spacing="10" padding="10">
+
+    <!-- Панель пользователя -->
+    <HBox spacing="20" alignment="CENTER_LEFT"
+          style="-fx-background-color: #ecf0f1; -fx-padding: 10; -fx-background-radius: 5;">
+        <VBox spacing="5">
+            <Label fx:id="welcomeLabel" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            <Label fx:id="roleLabel" style="-fx-text-fill: #7f8c8d;"/>
+        </VBox>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Выйти" onAction="#handleLogout"
+                style="-fx-background-color: #e74c3c; -fx-text-fill: white;"/>
+    </HBox>
+
+    <!-- Панель управления -->
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Поиск:"/>
+        <TextField fx:id="searchField" promptText="Введите название или описание..." prefWidth="300"/>
+        <Button text="Найти" onAction="#handleSearch"/>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <Button fx:id="addButton" text="Добавить проект" onAction="#handleAddProject"
+                style="-fx-background-color: #2ecc71; -fx-text-fill: white;"/>
+        <Button fx:id="editButton" text="Изменить" onAction="#handleEditProject"
+                style="-fx-background-color: #3498db; -fx-text-fill: white;"/>
+        <Button fx:id="deleteButton" text="Удалить" onAction="#handleDeleteProject"
+                style="-fx-background-color: #e74c3c; -fx-text-fill: white;"/>
+    </HBox>
+
+    <!-- Таблица проектов -->
+    <TableView fx:id="projectsTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="idColumn" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="titleColumn" text="Название проекта" prefWidth="250"/>
+            <TableColumn fx:id="descriptionColumn" text="Описание" prefWidth="400"/>
+            <TableColumn fx:id="statusColumn" text="Статус" prefWidth="100"/>
+            <TableColumn fx:id="startDateColumn" text="Дата начала" prefWidth="100"/>
+            <TableColumn fx:id="budgetColumn" text="Бюджет" prefWidth="100"/>
+        </columns>
+    </TableView>
+</VBox>
